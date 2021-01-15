@@ -1,4 +1,4 @@
-# Message Intro
+## Message Intro
 Monkey-Netty was designed around using custom messages that make it easy to send and receive data between the server and client. To accomplish this Monkey-Netty contains the `NetworkMessage` interface which can be implemented to create custom messages. In fact, all internal Monkey-Netty messages also use the `NetworkMessage` interface.
 
 ## Getting Started
