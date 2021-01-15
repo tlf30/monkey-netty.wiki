@@ -1,4 +1,4 @@
-# Client Intro
+## Client Intro
 The Netty-Money client was built on Netty.IO and is designed to run as a jMonekyEngine app state. It will establish a connection to the server with both a TCP and UDP channel. The client has built in features for reconnecting to the server given the loss of connection, message caching, using SSL for TCP traffic, and managing custom connection and message logic. 
 
 ## Getting Started
